@@ -1,0 +1,4 @@
+# The program writes its entry to /output, never into this repo.
+out/
+# Node dependencies, if any are ever added.
+node_modules/
